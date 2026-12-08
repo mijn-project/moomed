@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#151b30">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Parijs">
+<title>Parijs – dagplan</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="side">
+  <button id="sheet" aria-label="Paneel in- of uitklappen"><span></span></button>
+  <h1>Parijs – dagtrip</h1>
+  <div class="sub">Tik op een stop, of sleep de tijd om de dag te volgen</div>
+  <div class="clock"><span id="cl">08:30</span> <span id="lt"></span>
+    <input id="sl" type="range" min="510" max="1320" step="5" value="510" aria-label="Tijd"></div>
+  <div class="btns"><button id="prev" class="g">◀ Vorige</button><button id="next">Volgende ▶</button></div>
+  <div id="list"></div>
+  <div class="btns"><button id="all" class="g">Hele route</button><button id="sou" class="g">🛍 Souvenirs</button></div>
+  <div class="btns"><button id="ph" class="g">📷 Alle foto's</button><button id="loc" class="g">📍 Mijn locatie</button></div>
+  <div class="note">Reistijden zijn schattingen: check ze op de dag zelf in Google Maps of de RATP-app. In december gaat de zon rond 08:30 op en rond 17:00 onder.</div>
+</div>
+<div id="map"></div>
+
+<div id="gv">
+  <div class="top"><button id="gc">✕</button>
+    <button class="g f act" data-f="all">Alle</button><button class="g f" data-f="morning">🌅</button><button class="g f" data-f="day">☀️ Dag</button><button class="g f" data-f="dusk">🌇 Schemer</button><button class="g f" data-f="night">🌙 Nacht</button><button class="g f" data-f="indoor">🏠 Binnen</button></div>
+  <div class="grid" id="gg"></div>
+</div>
+<div id="big"><div class="nv" style="left:4px" id="bp">‹</div><img alt=""><div class="nv" style="right:4px" id="bn">›</div><div class="cp"></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
+
